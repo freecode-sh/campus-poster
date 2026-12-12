@@ -5,8 +5,9 @@
     "description": "Design a campus print with illustrated maps, custom lettering and color palettes. Download a vector poster.",
     "tags": [
       "Design",
-      "Maps",
-      "Tools"
+      "Students",
+      "Creator tools",
+      "Apps"
     ],
     "cover": {
       "path": "docs/art/cover.webp",
@@ -15,14 +16,31 @@
     "screenshots": [
       {
         "path": "docs/art/desktop.webp",
-        "caption": "Campus Poster on desktop"
+        "caption": "Campus Poster on desktop",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
       },
       {
         "path": "docs/art/mobile.webp",
-        "caption": "Campus Poster on mobile"
+        "caption": "Campus Poster on mobile",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
       }
     ],
-    "kind": "Campus map poster maker"
+    "kind": "Campus map poster maker",
+    "overview": {
+      "about": "Design a graduation gift with a fictional campus map, a dedication and a custom pin. Start by editing the title and palette. You can redraw the campus buildings in map.js or edit the downloaded SVG in a vector editor."
+    },
+    "faq": [
+      {
+        "question": "Can I use a real university map?",
+        "answer": "The included designs are illustrations. To recreate your campus, draw your own building outlines in map.js. The template does not use a mapping service."
+      }
+    ]
   },
   "workspace": {
     "runtime": "worker"
