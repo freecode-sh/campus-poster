@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus Poster</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong
+      ><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32">
+        <path
+          d="M2 7L11 3V25L2 29ZM13 3L21 7V29L13 25ZM23 7L31 3V25L23 29Z"
+          fill="currentColor"
+        /></svg
+      >Campus Poster</strong
+    ><button id="save">Download SVG &nbsp; ↓</button>
+  </header>
+  <main>
+    <div class="table">
+      <svg
+        id="poster"
+        xmlns="http://www.w3.org/2000/svg"
+        width="1800"
+        height="2400"
+        viewBox="0 0 600 800"
+        font-family="Arial, sans-serif"
+      >
+        <defs>
+          <clipPath id="cut"><rect x="28" y="75" width="544" height="542" /></clipPath>
+        </defs>
+        <rect id="paper" width="600" height="800" />
+        <g id="lettering">
+          <text id="sub" x="28" y="49" font-size="16" font-weight="bold" letter-spacing="2" />
+          <text id="edition" x="572" y="49" font-size="16" text-anchor="end" />
+          <text id="title" x="24" y="713" font-size="94" font-weight="bold" letter-spacing="-4" />
+          <rect x="28" y="733" width="544" height="2" />
+          <text id="bottom" x="28" y="770" font-size="19" />
+          <text
+            id="number"
+            x="572"
+            y="770"
+            font-size="17"
+            text-anchor="end"
+            font-family="monospace"
+          />
+        </g>
+        <g clip-path="url(#cut)" id="map"></g>
+      </svg>
+    </div>
+    <form>
+      <h1>Design your print</h1>
+      <label
+        >Illustrated campus<select id="campus">
+          <option>Riverbend</option>
+          <option>North Point</option>
+          <option>Lakeview</option>
+        </select></label
+      >
+      <label>Title<input id="name" value="Riverbend" maxlength="26" /></label>
+      <label>School<input id="school" value="College of Design" maxlength="30" /></label>
+      <label>Dedication<input id="line" value="Class of 2027" maxlength="36" /></label>
+      <fieldset>
+        <legend>Ink palette</legend>
+        <div id="colors"></div>
+      </fieldset>
+      <label class="check"
+        ><input type="checkbox" id="marker" checked /> Mark a favorite spot</label
+      >
+      <p>Click the map to place your pin. These three campuses are fictional.</p>
+      <button type="reset">Reset print</button>
+    </form>
+  </main>
+  <script src="map.js"></script>
+  <script src="app.js"></script>
+</html>

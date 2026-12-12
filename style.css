@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  color: #222823;
+  background: #fffdf7;
+  margin: 0;
+  font:
+    15px Arial,
+    sans-serif;
+}
+header,
+header strong,
+.check,
+#colors {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  padding: 15px 4%;
+  justify-content: space-between;
+  border-bottom: 1px solid #c9cbc1;
+}
+strong {
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+button,
+select,
+input {
+  border-radius: 6px;
+  font: inherit;
+  background: white;
+  color: inherit;
+  border: 1px solid #c6c9bf;
+  padding: 11px 13px;
+  min-height: 44px;
+}
+button,
+select,
+.check {
+  cursor: pointer;
+}
+button:hover {
+  border-color: #111;
+}
+#save {
+  background: #202a23;
+  color: white;
+  padding-inline: 20px;
+  border: none;
+}
+#save:hover {
+  background: #425e49;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr clamp(330px, 32%, 480px);
+  min-height: calc(100svh - 75px);
+}
+.table {
+  background: #dddcd3;
+  background-image:
+    linear-gradient(#fff4 1px, transparent 1px), linear-gradient(90deg, #fff4 1px, transparent 1px);
+  background-size: 30px 30px;
+  display: grid;
+  place-items: center;
+  padding: 36px;
+  min-width: 0;
+}
+#poster {
+  width: min(100%, 56vh, 680px);
+  height: auto;
+  box-shadow:
+    0 18px 40px -12px #3f362964,
+    0 2px 4px #493d3020;
+}
+#map {
+  cursor: crosshair;
+}
+form {
+  align-self: center;
+  padding: 36px clamp(26px, 3vw, 52px);
+}
+h1 {
+  font:
+    normal 36px/1.05 Georgia,
+    serif;
+  letter-spacing: -1.6px;
+  margin: 0 0 28px;
+}
+label,
+legend {
+  font-weight: bold;
+  font-size: 14px;
+}
+label,
+select,
+input {
+  display: block;
+  width: 100%;
+}
+label,
+fieldset {
+  margin: 0 0 20px;
+}
+input,
+select {
+  margin-top: 8px;
+  font: 16px Arial;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+}
+legend {
+  margin-bottom: 12px;
+}
+#colors button {
+  width: 50px;
+  height: 44px;
+  border: 2px solid #fffdf7;
+  outline: 1px solid #ccc;
+}
+#colors button[aria-pressed='true'] {
+  outline: 2px solid;
+}
+.check {
+  margin-bottom: 4px;
+}
+.check input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  min-height: 0;
+  accent-color: #222;
+}
+p {
+  color: #62675f;
+  line-height: 1.55;
+  margin: 10px 0 20px;
+}
+@media (max-width: 760px) {
+  main {
+    display: block;
+  }
+  .table {
+    padding: 24px;
+  }
+  strong {
+    font-size: 18px;
+    gap: 6px !important;
+  }
+  header svg {
+    width: 22px;
+  }
+  #save {
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+  form {
+    padding: 24px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  #poster {
+    width: min(100%, 42vh);
+  }
+}

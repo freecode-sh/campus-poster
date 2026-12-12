@@ -1,0 +1,30 @@
+{
+  "template": {
+    "slug": "campus-poster",
+    "title": "Campus Poster",
+    "description": "Design a campus print with illustrated maps, custom lettering and color palettes. Download a vector poster.",
+    "tags": [
+      "Design",
+      "Maps",
+      "Tools"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Campus Poster cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Campus Poster on desktop"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Campus Poster on mobile"
+      }
+    ],
+    "kind": "Campus map poster maker"
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}
